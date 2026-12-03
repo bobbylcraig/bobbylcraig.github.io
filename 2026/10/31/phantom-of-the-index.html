@@ -108,7 +108,7 @@
 
 <p><code class="language-plaintext highlighter-rouge">READ COMMITTED</code> gives up that promise. The same update takes no gap lock, and T2’s upsert goes right through. You can step through both versions here.</p>
 
-<div id="locks-transactions" class="cx vz-fig cx-fig lx lx-sim" data-viz-reserve="locks-sim" data-viz-title="Figure 1 · An update and an insert in the same gap" data-viz-caption="T1 updates job 5, which doesn&#39;t exist. Then T2 upserts job 6."><p class="vz-caption">T1 updates job 5, which doesn't exist. Then T2 upserts job 6.</p></div>
+<div id="locks-transactions" class="cx vz-fig cx-fig lx lx-sim" data-viz-reserve="locks-sim" data-viz-title="Figure 1 · An update and an insert in the same gap" data-viz-caption="T1 updates job 5, which doesn&#39;t exist. Then T2 upserts job 6."><p class="vz-figure-title">Figure 1 · An update and an insert in the same gap</p><p class="vz-caption">T1 updates job 5, which doesn't exist. Then T2 upserts job 6.</p></div>
 
 <h2 id="what-we-changed">What we changed</h2>
 
